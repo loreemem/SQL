@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36" version="28.2.7">
+  <diagram name="Page-1" id="0nZM98xM6g208sD_l4hi">
+    <mxGraphModel dx="1042" dy="527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-6" value="SOCIO&amp;nbsp;&lt;div&gt;id socio integer&lt;/div&gt;&lt;div&gt;nombre text&lt;/div&gt;&lt;div&gt;apellidos text&lt;/div&gt;&lt;div&gt;fecha/nacimiento&lt;/div&gt;&lt;div&gt;telefono text&lt;/div&gt;&lt;div&gt;dni text&lt;/div&gt;&lt;div&gt;num_socio text&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="120" y="100" width="160" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-7" value="&lt;b&gt;DIRECCION&lt;/b&gt;&lt;div&gt;&lt;b&gt;id_direccion integer&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;codigo_postal&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;calle text&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;numero text&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;piso text&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="420" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-18" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="PJOWhSFd0Z3nOM72N6wW-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-19" value="&lt;b&gt;N/N&lt;/b&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=0" edge="1" parent="1" source="PJOWhSFd0Z3nOM72N6wW-8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="550" y="325" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-8" value="PELICULA&lt;div&gt;id_pelicula integer&lt;/div&gt;&lt;div&gt;titulo text&lt;/div&gt;&lt;div&gt;genero text&lt;/div&gt;&lt;div&gt;director text&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="344" y="270" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-9" value="&lt;b&gt;COPIA&lt;/b&gt;&lt;div&gt;&lt;b&gt;id_copia integer&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;id_pelicula integer&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="560" y="270" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-20" value="N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="PJOWhSFd0Z3nOM72N6wW-11">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="250" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-11" value="PRESTAMO&lt;div&gt;id_prestamo integer&lt;/div&gt;&lt;div&gt;id_socio integer&lt;/div&gt;&lt;div&gt;id_copia integer&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="344" y="430" width="140" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="PJOWhSFd0Z3nOM72N6wW-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-16" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="PJOWhSFd0Z3nOM72N6wW-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-17" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="PJOWhSFd0Z3nOM72N6wW-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="175" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-12" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="374" y="140" width="80" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="PJOWhSFd0Z3nOM72N6wW-13" target="PJOWhSFd0Z3nOM72N6wW-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-13" value="copia" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="374" y="10" width="90" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="PJOWhSFd0Z3nOM72N6wW-22" value="&lt;div style=&quot;&quot;&gt;&lt;b&gt;PELICULA&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;id pelicula integer&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;titulo text&amp;nbsp;&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;genero text&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;director text&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;sinopsis text&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;&quot;&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="560" y="120" width="140" height="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
